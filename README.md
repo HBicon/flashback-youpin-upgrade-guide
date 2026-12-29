@@ -4,6 +4,7 @@
 
 ## 访问地址
 
+- Shanhs Docs 公开访问：<https://privatedocs.shs.ink/huangzhong/a_Ald1QnSV753nfj7/4OPQm2ysBzExroq/>
 - 公网评审站：<https://hbicon.github.io/flashback-youpin-upgrade-guide/>
 - GitHub 仓库：<https://github.com/HBicon/flashback-youpin-upgrade-guide>
 - 本地预览：<http://127.0.0.1:4174/>
